@@ -1,0 +1,4 @@
+AuthName "IT Only"
+AuthType Basic
+AuthUserFile /passwd/.htpasswd
+require valid-user
